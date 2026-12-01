@@ -1,0 +1,25 @@
+Du serum CNN held-out test evaluation
+0 = Not RP2+, 1 = RP2+
+
+count: 522
+accuracy: 0.6340996168582376
+balanced_accuracy: 0.6330064447935171
+sensitivity_RP2_positive: 0.7756653992395437
+specificity_Not_RP2_positive: 0.49034749034749037
+precision_RP2_positive: 0.6071428571428571
+f1_RP2_positive: 0.6811352253756261
+confusion_matrix_rows_actual_0_1: [[127, 132], [59, 204]]
+cross_entropy_loss: 0.6655611023592309
+roc_auc: 0.6864659336142226
+average_precision: 0.6921808372146044
+brier_score: 0.23486073585835865
+
+Patient-level aggregation (requires uniform patient labels):
+count: 29
+accuracy: 0.6206896551724138
+balanced_accuracy: 0.6261904761904762
+sensitivity_RP2_positive: 0.7857142857142857
+specificity_Not_RP2_positive: 0.4666666666666667
+precision_RP2_positive: 0.5789473684210527
+f1_RP2_positive: 0.6666666666666666
+confusion_matrix_rows_actual_0_1: [[7, 8], [3, 11]]

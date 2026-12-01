@@ -1,0 +1,57 @@
+{
+  "spectrum_level": {
+    "count": 522,
+    "accuracy": 0.6168582375478927,
+    "balanced_accuracy": 0.6152208699737216,
+    "sensitivity_RP2_positive": 0.8288973384030418,
+    "specificity_Not_RP2_positive": 0.4015444015444015,
+    "precision_RP2_positive": 0.5844504021447721,
+    "f1_RP2_positive": 0.6855345911949685,
+    "confusion_matrix_rows_actual_0_1": [
+      [
+        104,
+        155
+      ],
+      [
+        45,
+        218
+      ]
+    ],
+    "cross_entropy_loss": 0.6487015051860006,
+    "roc_auc": 0.6848657457022476,
+    "average_precision": 0.6743110943287893,
+    "brier_score": 0.22922994684766068
+  },
+  "test_dataset": "C:\\Users\\ehendr02\\Desktop\\CMPE 401\\Self Defined Raman Project\\code\\CNN designed for serum\\du_serum_cnn_experiment\\heldout_test.npz",
+  "checkpoint": "C:\\Users\\ehendr02\\Desktop\\CMPE 401\\Self Defined Raman Project\\code\\CNN designed for serum\\du_serum_cnn_experiment\\new basline - filters and optmizer\\runs\\20261201_134616_LR_0_0001_BS_12_WD_0__Filters_4\\du_serum_cnn_best.pt",
+  "best_validation_epoch": 1,
+  "classification_threshold": 0.5,
+  "class_labels": {
+    "0": "Not RP2+",
+    "1": "RP2+"
+  },
+  "n_model_parameters": 914,
+  "class_counts": [
+    259,
+    263
+  ],
+  "patient_level_mean_probability": {
+    "count": 29,
+    "accuracy": 0.5862068965517241,
+    "balanced_accuracy": 0.5976190476190476,
+    "sensitivity_RP2_positive": 0.9285714285714286,
+    "specificity_Not_RP2_positive": 0.26666666666666666,
+    "precision_RP2_positive": 0.5416666666666666,
+    "f1_RP2_positive": 0.6842105263157895,
+    "confusion_matrix_rows_actual_0_1": [
+      [
+        4,
+        11
+      ],
+      [
+        1,
+        13
+      ]
+    ]
+  }
+}

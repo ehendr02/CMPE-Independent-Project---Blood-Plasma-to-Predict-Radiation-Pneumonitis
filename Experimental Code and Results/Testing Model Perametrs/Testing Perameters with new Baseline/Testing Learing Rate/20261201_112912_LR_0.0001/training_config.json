@@ -1,0 +1,29 @@
+{
+  "model": "Du et al. serum Raman CNN adaptation",
+  "seed": 1,
+  "epochs_requested": 70,
+  "batch_size": 12,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0,
+  "kernel_size": 5,
+  "pool_size": 8,
+  "n_points": 882,
+  "n_classes": 2,
+  "n_parameters": 1826,
+  "device": "cpu",
+  "data_file": "C:\\Users\\ehendr02\\Desktop\\CMPE 401\\Self Defined Raman Project\\code\\CNN designed for serum\\du_serum_cnn_experiment\\patient_split.npz",
+  "n_train": 1724,
+  "n_val": 246,
+  "train_class_counts": [
+    885,
+    839
+  ],
+  "val_class_counts": [
+    122,
+    124
+  ],
+  "labels": {
+    "0": "Not RP2+",
+    "1": "RP2+"
+  }
+}
